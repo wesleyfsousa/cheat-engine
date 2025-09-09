@@ -7,11 +7,11 @@ object frmAccessedMemory: TfrmAccessedMemory
   Caption = 'Find accessed memory regions'
   ClientHeight = 305
   ClientWidth = 641
+  Position = poScreenCenter
+  LCLVersion = '4.2.0.0'
   OnCreate = FormCreate
   OnDestroy = FormDestroy
   OnShow = FormShow
-  Position = poScreenCenter
-  LCLVersion = '2.2.2.0'
   object Panel1: TPanel
     Left = 0
     Height = 305
@@ -35,9 +35,9 @@ object frmAccessedMemory: TfrmAccessedMemory
       Width = 141
       Anchors = [akTop, akLeft, akRight]
       BorderSpacing.Left = 2
-      OnKeyDown = Edit2KeyDown
       ReadOnly = True
       TabOrder = 0
+      OnKeyDown = Edit2KeyDown
     end
     object Edit1: TEdit
       AnchorSideLeft.Control = Panel1
@@ -51,9 +51,9 @@ object frmAccessedMemory: TfrmAccessedMemory
       Width = 141
       Anchors = [akTop, akLeft, akRight]
       BorderSpacing.Left = 2
-      OnKeyDown = Edit1KeyDown
       ReadOnly = True
       TabOrder = 1
+      OnKeyDown = Edit1KeyDown
     end
     object Label3: TLabel
       AnchorSideLeft.Control = Panel1
@@ -94,8 +94,8 @@ object frmAccessedMemory: TfrmAccessedMemory
       AutoSize = True
       BorderSpacing.Left = 5
       Caption = 'Clear'
-      OnClick = btnClearSmallSnapshotClick
       TabOrder = 2
+      OnClick = btnClearSmallSnapshotClick
     end
     object btnClearSmallSnapshot1: TButton
       AnchorSideLeft.Control = Edit2
@@ -111,8 +111,8 @@ object frmAccessedMemory: TfrmAccessedMemory
       AutoSize = True
       BorderSpacing.Left = 5
       Caption = 'Clear'
-      OnClick = btnClearSmallSnapshot1Click
       TabOrder = 3
+      OnClick = btnClearSmallSnapshot1Click
     end
     object Button2: TButton
       AnchorSideLeft.Control = btnClearSmallSnapshot
@@ -127,8 +127,8 @@ object frmAccessedMemory: TfrmAccessedMemory
       BorderSpacing.Right = 2
       Caption = 'Start'
       Constraints.MinWidth = 75
-      OnClick = startMonitor
       TabOrder = 4
+      OnClick = startMonitor
     end
     object Button3: TButton
       AnchorSideLeft.Control = btnClearSmallSnapshot
@@ -144,8 +144,8 @@ object frmAccessedMemory: TfrmAccessedMemory
       Caption = 'Stop'
       Constraints.MinWidth = 75
       Enabled = False
-      OnClick = stopMonitor
       TabOrder = 5
+      OnClick = stopMonitor
     end
     object Button1: TButton
       AnchorSideLeft.Side = asrCenter
@@ -161,8 +161,8 @@ object frmAccessedMemory: TfrmAccessedMemory
       BorderSpacing.Bottom = 10
       Caption = 'Set hotkeys'
       Constraints.MinWidth = 95
-      OnClick = Button1Click
       TabOrder = 6
+      OnClick = Button1Click
     end
     object lblLost: TLabel
       AnchorSideRight.Control = Panel1
@@ -196,7 +196,7 @@ object frmAccessedMemory: TfrmAccessedMemory
         Options = [coAllowClick, coEnabled, coParentBidiMode, coParentColor, coResizable, coShowDropMark, coVisible, coSmartResize, coAllowFocus, coEditable]
         Position = 1
         Text = 'First Accessed By'
-        Width = 155
+        Width = 159
       end>
     Header.Options = [hoAutoResize, hoColumnResize, hoDrag, hoShowSortGlyphs, hoVisible]
     TabOrder = 1

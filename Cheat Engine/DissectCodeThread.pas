@@ -11,8 +11,8 @@ uses
   {$ifdef windows}
   windows,
   {$endif}
-  LCLIntf,sysutils,syncobjs,Classes,disassembler, NewKernelHandler, math,
-  MemoryQuery, CEFuncProc, maps, LastDisassembleData, commonTypeDefs, AvgLvlTree;
+  LCLIntf,sysutils,syncobjs,Classes,disassembler, NewKernelHandler, Math,
+  MemoryQuery, CEFuncProc, maps, LastDisassembleData, commonTypeDefs, AvgLvlTree, AVL_Tree;
 
 
 type
@@ -152,7 +152,7 @@ var dissectcode: tdissectcodethread;
 
 implementation
 
-uses ProcessHandlerUnit, parsers, symbolhandler, symbolhandlerstructs, {$ifdef laztrunk}AVL_Tree{$else}laz_avl_Tree{$endif};
+uses ProcessHandlerUnit, parsers, symbolhandler, symbolhandlerstructs;
 
 resourcestring
   rsInvalidDissectCodeFile = 'Invalid dissect code file';

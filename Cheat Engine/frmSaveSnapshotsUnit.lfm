@@ -6,12 +6,12 @@ object frmSaveSnapshots: TfrmSaveSnapshots
   Caption = 'Save snapshots'
   ClientHeight = 250
   ClientWidth = 645
+  Position = poScreenCenter
+  LCLVersion = '4.2.0.0'
   OnCloseQuery = FormCloseQuery
   OnCreate = FormCreate
   OnDestroy = FormDestroy
   OnShow = FormShow
-  Position = poScreenCenter
-  LCLVersion = '1.6.0.4'
   object Label1: TLabel
     Left = 0
     Height = 15
@@ -74,8 +74,8 @@ object frmSaveSnapshots: TfrmSaveSnapshots
       BorderSpacing.Top = 4
       BorderSpacing.Right = 4
       Caption = 'Save selected snapshots'
-      OnClick = btnSaveClick
       TabOrder = 0
+      OnClick = btnSaveClick
     end
     object lblSelectAll: TLabel
       AnchorSideLeft.Control = Panel2
@@ -104,8 +104,8 @@ object frmSaveSnapshots: TfrmSaveSnapshots
       BorderSpacing.Top = 6
       BorderSpacing.Bottom = 6
       Caption = 'Done'
-      OnClick = btnDoneClick
       TabOrder = 1
+      OnClick = btnDoneClick
     end
     object lblDeselectAll: TLabel
       AnchorSideLeft.Control = lblSelectAll
@@ -135,8 +135,8 @@ object frmSaveSnapshots: TfrmSaveSnapshots
       Anchors = [akTop, akRight]
       BorderSpacing.Left = 4
       Caption = 'Combined select'
-      OnClick = btnCombinedSelectClick
       TabOrder = 2
+      OnClick = btnCombinedSelectClick
     end
   end
   object SaveDialog1: TSaveDialog
@@ -144,7 +144,7 @@ object frmSaveSnapshots: TfrmSaveSnapshots
     DefaultExt = '.ce3dsnapshot'
     Filter = 'ce3dsnapshot|*.ce3dsnapshot'
     Options = [ofPathMustExist, ofEnableSizing, ofViewDetail]
-    left = 120
-    top = 48
+    Left = 120
+    Top = 48
   end
 end
